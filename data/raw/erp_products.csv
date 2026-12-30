@@ -1,0 +1,501 @@
+Product_ID,Product_Name,Category,Sub_Category,Cost_Price
+PRD-0001,Smartphones Model 204,Electronics,Smartphones,130.0
+PRD-0002,Smartwatches Model 716,  Electronics ,Smartwatches,55.91
+PRD-0003,Laptops Model 559,Electronics,Laptops,353.65
+PRD-0004,Coffee Makers Model 384,Home & Kitchen,Coffee Makers,88.23
+PRD-0005,Women Clothing Model 199,Fashion,Women Clothing,174.93
+PRD-0006,Cookware Model 649,Home & Kitchen,Cookware,405.49
+PRD-0007,Smartwatches Model 982,  Electronics ,Smartwatches,153.66
+PRD-0008,Blenders Model 396,Home & Kitchen,Blenders,32.45
+PRD-0009,Laptops Model 954,Electronics,Laptops,196.26
+PRD-0010,Blenders Model 799,Home & Kitchen,Blenders,112.66
+PRD-0011,Laptops Model 376,Electronics,Laptops,129.96
+PRD-0012,Shoes Model 132,Fashion,Shoes,390.24
+PRD-0013,Lighting Model 997,Home & Kitchen,Lighting,113.38
+PRD-0014,Blenders Model 569,Home & Kitchen,Blenders,203.86
+PRD-0015,Shoes Model 864,  Fashion ,Shoes,375.04
+PRD-0016,Yoga Mats Model 621,Sports,Yoga Mats,117.47
+PRD-0017,Gym Equipment Model 263,Sports,Gym Equipment,431.94
+PRD-0018,Yoga Mats Model 641,  Sports ,Yoga Mats,196.99
+PRD-0019,Coffee Makers Model 868,Home & Kitchen,Coffee Makers,66.13
+PRD-0020,Cookware Model 839,  Home & Kitchen ,Cookware,223.03
+PRD-0021,Blenders Model 961,Home & Kitchen,Blenders,62.14
+PRD-0022,Women Clothing Model 643,Fashion,Women Clothing,89.16
+PRD-0023,Headphones Model 951,Electronics,Headphones,64.82
+PRD-0024,Blenders Model 187,  Home & Kitchen ,Blenders,440.22
+PRD-0025,Gym Equipment Model 775,Sports,Gym Equipment,271.03
+PRD-0026,Yoga Mats Model 316,  Sports ,Yoga Mats,268.56
+PRD-0027,Shoes Model 629,Fashion,Shoes,339.13
+PRD-0028,Gym Equipment Model 667,Sports,Gym Equipment,
+PRD-0029,Women Clothing Model 169,  Fashion ,Women Clothing,356.84
+PRD-0030,Headphones Model 319,  Electronics ,Headphones,126.62
+PRD-0031,Bags Model 196,Fashion,Bags,241.76
+PRD-0032,Smartwatches Model 155,Electronics,Smartwatches,211.44
+PRD-0033,Smartphones Model 354,Electronics,Smartphones,176.26
+PRD-0034,Women Clothing Model 573,Fashion,Women Clothing,78.69
+PRD-0035,Men Clothing Model 151,Fashion,Men Clothing,432.06
+PRD-0036,Smartphones Model 597,Electronics,Smartphones,425.86
+PRD-0037,Gym Equipment Model 102,Sports,Gym Equipment,452.2
+PRD-0038,Running Shoes Model 813,Sports,Running Shoes,394.71
+PRD-0039,Gym Equipment Model 853,  Sports ,Gym Equipment,116.67
+PRD-0040,Headphones Model 973,  Electronics ,Headphones,296.25
+PRD-0041,Men Clothing Model 709,Fashion,Men Clothing,49.25
+PRD-0042,Laptops Model 692,Electronics,Laptops,471.38
+PRD-0043,Smartphones Model 367,Electronics,Smartphones,296.0
+PRD-0044,Shoes Model 407,Fashion,Shoes,203.94
+PRD-0045,Running Shoes Model 736,Sports,Running Shoes,
+PRD-0046,Smartphones Model 457,Electronics,Smartphones,257.88
+PRD-0047,Laptops Model 820,Electronics,Laptops,87.3
+PRD-0048,Coffee Makers Model 206,Home & Kitchen,Coffee Makers,281.76
+PRD-0049,Shoes Model 378,  Fashion ,Shoes,62.45
+PRD-0050,Blenders Model 370,Home & Kitchen,Blenders,109.76
+PRD-0051,Running Shoes Model 533,Sports,Running Shoes,424.59
+PRD-0052,Coffee Makers Model 368,  Home & Kitchen ,Coffee Makers,387.85
+PRD-0053,Bags Model 177,Fashion,Bags,
+PRD-0054,Men Clothing Model 230,Fashion,Men Clothing,295.43
+PRD-0055,Headphones Model 140,Electronics,Headphones,467.21
+PRD-0056,Blenders Model 673,Home & Kitchen,Blenders,336.8
+PRD-0057,Yoga Mats Model 266,Sports,Yoga Mats,463.62
+PRD-0058,Bags Model 521,  Fashion ,Bags,370.92
+PRD-0059,Shoes Model 139,  Fashion ,Shoes,353.63
+PRD-0060,Gym Equipment Model 940,  Sports ,Gym Equipment,460.04
+PRD-0061,Women Clothing Model 985,  Fashion ,Women Clothing,104.63
+PRD-0062,Headphones Model 963,Electronics,Headphones,259.61
+PRD-0063,Coffee Makers Model 371,  Home & Kitchen ,Coffee Makers,485.5
+PRD-0064,Smartphones Model 546,Electronics,Smartphones,179.39
+PRD-0065,Smartwatches Model 546,Electronics,Smartwatches,
+PRD-0066,Laptops Model 438,Electronics,Laptops,44.29
+PRD-0067,Coffee Makers Model 518,Home & Kitchen,Coffee Makers,157.16
+PRD-0068,Lighting Model 780,Home & Kitchen,Lighting,281.66
+PRD-0069,Yoga Mats Model 515,Sports,Yoga Mats,95.27
+PRD-0070,Headphones Model 770,Electronics,Headphones,220.65
+PRD-0071,Lighting Model 912,Home & Kitchen,Lighting,341.06
+PRD-0072,Men Clothing Model 195,Fashion,Men Clothing,335.29
+PRD-0073,Shoes Model 350,Fashion,Shoes,
+PRD-0074,Yoga Mats Model 744,Sports,Yoga Mats,45.69
+PRD-0075,Bags Model 105,Fashion,Bags,129.55
+PRD-0076,Smartwatches Model 575,Electronics,Smartwatches,404.01
+PRD-0077,Laptops Model 575,Electronics,Laptops,69.47
+PRD-0078,Lighting Model 950,Home & Kitchen,Lighting,362.44
+PRD-0079,Gym Equipment Model 353,Sports,Gym Equipment,242.59
+PRD-0080,Lighting Model 392,Home & Kitchen,Lighting,144.55
+PRD-0081,Shoes Model 254,Fashion,Shoes,447.58
+PRD-0082,Bags Model 517,Fashion,Bags,356.15
+PRD-0083,Lighting Model 888,Home & Kitchen,Lighting,111.35
+PRD-0084,Smartwatches Model 499,Electronics,Smartwatches,471.94
+PRD-0085,Yoga Mats Model 325,Sports,Yoga Mats,277.6
+PRD-0086,Gym Equipment Model 784,Sports,Gym Equipment,247.96
+PRD-0087,Yoga Mats Model 737,  Sports ,Yoga Mats,239.02
+PRD-0088,Smartwatches Model 538,Electronics,Smartwatches,334.87
+PRD-0089,Bags Model 565,  Fashion ,Bags,137.48
+PRD-0090,Cookware Model 951,Home & Kitchen,Cookware,195.77
+PRD-0091,Running Shoes Model 153,Sports,Running Shoes,240.45
+PRD-0092,Blenders Model 872,Home & Kitchen,Blenders,392.8
+PRD-0093,Laptops Model 229,  Electronics ,Laptops,19.99
+PRD-0094,Yoga Mats Model 362,  Sports ,Yoga Mats,474.4
+PRD-0095,Blenders Model 896,Home & Kitchen,Blenders,482.23
+PRD-0096,Shoes Model 793,  Fashion ,Shoes,22.58
+PRD-0097,Running Shoes Model 950,Sports,Running Shoes,107.18
+PRD-0098,Men Clothing Model 924,Fashion,Men Clothing,157.78
+PRD-0099,Smartphones Model 618,Electronics,Smartphones,219.91
+PRD-0100,Coffee Makers Model 470,Home & Kitchen,Coffee Makers,412.94
+PRD-0101,Yoga Mats Model 766,  Sports ,Yoga Mats,96.31
+PRD-0102,Lighting Model 430,Home & Kitchen,Lighting,414.61
+PRD-0103,Men Clothing Model 683,Fashion,Men Clothing,230.89
+PRD-0104,Running Shoes Model 317,  Sports ,Running Shoes,426.97
+PRD-0105,Cookware Model 382,Home & Kitchen,Cookware,441.36
+PRD-0106,Laptops Model 876,  Electronics ,Laptops,362.84
+PRD-0107,Bags Model 195,Fashion,Bags,250.5
+PRD-0108,Blenders Model 477,Home & Kitchen,Blenders,129.22
+PRD-0109,Yoga Mats Model 438,Sports,Yoga Mats,218.5
+PRD-0110,Lighting Model 297,Home & Kitchen,Lighting,133.19
+PRD-0111,Coffee Makers Model 296,Home & Kitchen,Coffee Makers,475.93
+PRD-0112,Bags Model 711,Fashion,Bags,298.9
+PRD-0113,Coffee Makers Model 409,Home & Kitchen,Coffee Makers,155.16
+PRD-0114,Laptops Model 814,Electronics,Laptops,487.4
+PRD-0115,Bags Model 590,  Fashion ,Bags,16.01
+PRD-0116,Running Shoes Model 589,  Sports ,Running Shoes,35.17
+PRD-0117,Smartphones Model 154,Electronics,Smartphones,46.3
+PRD-0118,Women Clothing Model 354,Fashion,Women Clothing,475.07
+PRD-0119,Smartwatches Model 635,Electronics,Smartwatches,397.46
+PRD-0120,Running Shoes Model 539,Sports,Running Shoes,155.7
+PRD-0121,Coffee Makers Model 312,Home & Kitchen,Coffee Makers,372.64
+PRD-0122,Shoes Model 176,Fashion,Shoes,86.96
+PRD-0123,Men Clothing Model 133,Fashion,Men Clothing,347.79
+PRD-0124,Shoes Model 803,Fashion,Shoes,354.46
+PRD-0125,Shoes Model 302,Fashion,Shoes,316.28
+PRD-0126,Gym Equipment Model 946,Sports,Gym Equipment,327.34
+PRD-0127,Men Clothing Model 944,  Fashion ,Men Clothing,398.39
+PRD-0128,Lighting Model 378,  Home & Kitchen ,Lighting,347.45
+PRD-0129,Running Shoes Model 430,  Sports ,Running Shoes,29.53
+PRD-0130,Coffee Makers Model 689,  Home & Kitchen ,Coffee Makers,481.34
+PRD-0131,Headphones Model 631,Electronics,Headphones,383.92
+PRD-0132,Running Shoes Model 603,  Sports ,Running Shoes,296.81
+PRD-0133,Smartwatches Model 978,Electronics,Smartwatches,173.32
+PRD-0134,Shoes Model 510,Fashion,Shoes,252.78
+PRD-0135,Smartwatches Model 891,  Electronics ,Smartwatches,133.68
+PRD-0136,Yoga Mats Model 573,Sports,Yoga Mats,10.56
+PRD-0137,Gym Equipment Model 740,  Sports ,Gym Equipment,187.27
+PRD-0138,Gym Equipment Model 548,Sports,Gym Equipment,279.12
+PRD-0139,Gym Equipment Model 826,  Sports ,Gym Equipment,318.71
+PRD-0140,Shoes Model 961,Fashion,Shoes,280.6
+PRD-0141,Smartwatches Model 833,Electronics,Smartwatches,327.38
+PRD-0142,Cookware Model 567,Home & Kitchen,Cookware,246.42
+PRD-0143,Bags Model 239,  Fashion ,Bags,303.7
+PRD-0144,Headphones Model 906,Electronics,Headphones,428.66
+PRD-0145,Coffee Makers Model 775,Home & Kitchen,Coffee Makers,156.29
+PRD-0146,Gym Equipment Model 881,Sports,Gym Equipment,247.33
+PRD-0147,Running Shoes Model 344,Sports,Running Shoes,436.1
+PRD-0148,Gym Equipment Model 584,Sports,Gym Equipment,211.28
+PRD-0149,Running Shoes Model 255,Sports,Running Shoes,398.27
+PRD-0150,Gym Equipment Model 202,  Sports ,Gym Equipment,483.02
+PRD-0151,Gym Equipment Model 519,Sports,Gym Equipment,233.89
+PRD-0152,Men Clothing Model 809,Fashion,Men Clothing,484.91
+PRD-0153,Yoga Mats Model 646,  Sports ,Yoga Mats,171.0
+PRD-0154,Running Shoes Model 654,Sports,Running Shoes,444.84
+PRD-0155,Smartphones Model 332,Electronics,Smartphones,345.36
+PRD-0156,Smartwatches Model 202,Electronics,Smartwatches,382.58
+PRD-0157,Gym Equipment Model 915,Sports,Gym Equipment,
+PRD-0158,Headphones Model 521,Electronics,Headphones,221.04
+PRD-0159,Women Clothing Model 799,  Fashion ,Women Clothing,308.65
+PRD-0160,Bags Model 360,Fashion,Bags,80.13
+PRD-0161,Running Shoes Model 394,Sports,Running Shoes,450.47
+PRD-0162,Men Clothing Model 754,Fashion,Men Clothing,179.33
+PRD-0163,Yoga Mats Model 493,Sports,Yoga Mats,424.2
+PRD-0164,Gym Equipment Model 816,Sports,Gym Equipment,290.24
+PRD-0165,Coffee Makers Model 679,Home & Kitchen,Coffee Makers,332.53
+PRD-0166,Smartwatches Model 335,Electronics,Smartwatches,452.44
+PRD-0167,Blenders Model 838,Home & Kitchen,Blenders,314.24
+PRD-0168,Men Clothing Model 551,Fashion,Men Clothing,326.71
+PRD-0169,Headphones Model 865,Electronics,Headphones,54.17
+PRD-0170,Gym Equipment Model 474,Sports,Gym Equipment,395.39
+PRD-0171,Blenders Model 925,Home & Kitchen,Blenders,414.1
+PRD-0172,Cookware Model 872,Home & Kitchen,Cookware,239.48
+PRD-0173,Bags Model 909,Fashion,Bags,404.25
+PRD-0174,Gym Equipment Model 866,Sports,Gym Equipment,70.56
+PRD-0175,Lighting Model 339,Home & Kitchen,Lighting,470.74
+PRD-0176,Gym Equipment Model 724,Sports,Gym Equipment,472.15
+PRD-0177,Men Clothing Model 764,Fashion,Men Clothing,237.49
+PRD-0178,Gym Equipment Model 604,  Sports ,Gym Equipment,473.67
+PRD-0179,Smartphones Model 479,Electronics,Smartphones,273.4
+PRD-0180,Yoga Mats Model 201,Sports,Yoga Mats,85.72
+PRD-0181,Yoga Mats Model 479,Sports,Yoga Mats,
+PRD-0182,Bags Model 802,Fashion,Bags,125.7
+PRD-0183,Cookware Model 968,  Home & Kitchen ,Cookware,145.18
+PRD-0184,Gym Equipment Model 121,Sports,Gym Equipment,324.44
+PRD-0185,Headphones Model 170,Electronics,Headphones,71.7
+PRD-0186,Women Clothing Model 907,Fashion,Women Clothing,124.17
+PRD-0187,Headphones Model 356,Electronics,Headphones,80.9
+PRD-0188,Men Clothing Model 908,Fashion,Men Clothing,
+PRD-0189,Shoes Model 531,  Fashion ,Shoes,140.03
+PRD-0190,Smartphones Model 211,Electronics,Smartphones,391.23
+PRD-0191,Yoga Mats Model 987,Sports,Yoga Mats,311.4
+PRD-0192,Lighting Model 967,Home & Kitchen,Lighting,25.26
+PRD-0193,Running Shoes Model 175,Sports,Running Shoes,250.23
+PRD-0194,Headphones Model 748,Electronics,Headphones,42.18
+PRD-0195,Lighting Model 719,Home & Kitchen,Lighting,269.97
+PRD-0196,Gym Equipment Model 998,Sports,Gym Equipment,66.06
+PRD-0197,Bags Model 564,Fashion,Bags,121.96
+PRD-0198,Running Shoes Model 361,Sports,Running Shoes,163.15
+PRD-0199,Blenders Model 187,Home & Kitchen,Blenders,242.39
+PRD-0200,Smartwatches Model 669,  Electronics ,Smartwatches,372.01
+PRD-0201,Headphones Model 868,Electronics,Headphones,211.3
+PRD-0202,Yoga Mats Model 206,  Sports ,Yoga Mats,150.94
+PRD-0203,Women Clothing Model 965,Fashion,Women Clothing,119.88
+PRD-0204,Coffee Makers Model 965,Home & Kitchen,Coffee Makers,291.31
+PRD-0205,Headphones Model 447,  Electronics ,Headphones,143.9
+PRD-0206,Coffee Makers Model 171,  Home & Kitchen ,Coffee Makers,80.19
+PRD-0207,Men Clothing Model 564,  Fashion ,Men Clothing,269.94
+PRD-0208,Blenders Model 681,Home & Kitchen,Blenders,363.58
+PRD-0209,Smartphones Model 183,  Electronics ,Smartphones,
+PRD-0210,Lighting Model 379,Home & Kitchen,Lighting,247.97
+PRD-0211,Men Clothing Model 707,Fashion,Men Clothing,64.34
+PRD-0212,Yoga Mats Model 713,Sports,Yoga Mats,32.25
+PRD-0213,Smartphones Model 882,Electronics,Smartphones,473.21
+PRD-0214,Cookware Model 279,Home & Kitchen,Cookware,13.79
+PRD-0215,Bags Model 784,Fashion,Bags,122.75
+PRD-0216,Coffee Makers Model 570,Home & Kitchen,Coffee Makers,373.6
+PRD-0217,Headphones Model 527,Electronics,Headphones,290.97
+PRD-0218,Coffee Makers Model 732,Home & Kitchen,Coffee Makers,483.44
+PRD-0219,Yoga Mats Model 349,Sports,Yoga Mats,53.18
+PRD-0220,Yoga Mats Model 863,Sports,Yoga Mats,48.54
+PRD-0221,Blenders Model 216,Home & Kitchen,Blenders,92.39
+PRD-0222,Shoes Model 251,Fashion,Shoes,479.53
+PRD-0223,Men Clothing Model 878,  Fashion ,Men Clothing,106.66
+PRD-0224,Laptops Model 677,Electronics,Laptops,317.69
+PRD-0225,Yoga Mats Model 739,Sports,Yoga Mats,286.6
+PRD-0226,Cookware Model 410,  Home & Kitchen ,Cookware,43.46
+PRD-0227,Coffee Makers Model 138,Home & Kitchen,Coffee Makers,46.35
+PRD-0228,Headphones Model 975,Electronics,Headphones,47.6
+PRD-0229,Smartwatches Model 142,Electronics,Smartwatches,281.62
+PRD-0230,Yoga Mats Model 254,Sports,Yoga Mats,167.55
+PRD-0231,Smartwatches Model 831,  Electronics ,Smartwatches,450.57
+PRD-0232,Laptops Model 636,  Electronics ,Laptops,356.73
+PRD-0233,Shoes Model 446,Fashion,Shoes,148.62
+PRD-0234,Headphones Model 390,  Electronics ,Headphones,56.31
+PRD-0235,Blenders Model 458,Home & Kitchen,Blenders,295.54
+PRD-0236,Lighting Model 672,  Home & Kitchen ,Lighting,357.33
+PRD-0237,Yoga Mats Model 948,Sports,Yoga Mats,408.46
+PRD-0238,Smartwatches Model 319,Electronics,Smartwatches,18.93
+PRD-0239,Lighting Model 402,  Home & Kitchen ,Lighting,499.99
+PRD-0240,Smartphones Model 711,Electronics,Smartphones,439.43
+PRD-0241,Gym Equipment Model 928,  Sports ,Gym Equipment,417.36
+PRD-0242,Bags Model 554,  Fashion ,Bags,188.51
+PRD-0243,Lighting Model 903,Home & Kitchen,Lighting,127.19
+PRD-0244,Gym Equipment Model 572,Sports,Gym Equipment,474.09
+PRD-0245,Lighting Model 304,Home & Kitchen,Lighting,215.14
+PRD-0246,Shoes Model 205,  Fashion ,Shoes,245.49
+PRD-0247,Headphones Model 625,  Electronics ,Headphones,88.55
+PRD-0248,Bags Model 457,  Fashion ,Bags,456.15
+PRD-0249,Smartwatches Model 183,  Electronics ,Smartwatches,255.98
+PRD-0250,Blenders Model 765,  Home & Kitchen ,Blenders,466.1
+PRD-0251,Blenders Model 812,  Home & Kitchen ,Blenders,150.57
+PRD-0252,Bags Model 362,Fashion,Bags,12.57
+PRD-0253,Women Clothing Model 213,Fashion,Women Clothing,366.35
+PRD-0254,Blenders Model 912,Home & Kitchen,Blenders,33.4
+PRD-0255,Gym Equipment Model 116,  Sports ,Gym Equipment,453.52
+PRD-0256,Women Clothing Model 684,Fashion,Women Clothing,10.77
+PRD-0257,Gym Equipment Model 169,Sports,Gym Equipment,51.95
+PRD-0258,Smartwatches Model 482,Electronics,Smartwatches,31.33
+PRD-0259,Coffee Makers Model 772,Home & Kitchen,Coffee Makers,43.1
+PRD-0260,Headphones Model 758,  Electronics ,Headphones,182.63
+PRD-0261,Bags Model 238,Fashion,Bags,244.48
+PRD-0262,Smartwatches Model 142,  Electronics ,Smartwatches,108.78
+PRD-0263,Cookware Model 359,Home & Kitchen,Cookware,494.67
+PRD-0264,Laptops Model 771,Electronics,Laptops,
+PRD-0265,Cookware Model 861,  Home & Kitchen ,Cookware,190.33
+PRD-0266,Running Shoes Model 476,Sports,Running Shoes,101.54
+PRD-0267,Coffee Makers Model 942,Home & Kitchen,Coffee Makers,48.67
+PRD-0268,Shoes Model 413,Fashion,Shoes,49.23
+PRD-0269,Yoga Mats Model 557,Sports,Yoga Mats,91.66
+PRD-0270,Headphones Model 910,Electronics,Headphones,223.12
+PRD-0271,Smartphones Model 867,Electronics,Smartphones,209.04
+PRD-0272,Men Clothing Model 135,  Fashion ,Men Clothing,307.71
+PRD-0273,Men Clothing Model 680,Fashion,Men Clothing,326.13
+PRD-0274,Laptops Model 881,Electronics,Laptops,474.92
+PRD-0275,Laptops Model 355,Electronics,Laptops,205.04
+PRD-0276,Smartphones Model 675,Electronics,Smartphones,254.53
+PRD-0277,Headphones Model 726,Electronics,Headphones,354.98
+PRD-0278,Lighting Model 276,Home & Kitchen,Lighting,76.51
+PRD-0279,Gym Equipment Model 783,Sports,Gym Equipment,484.11
+PRD-0280,Coffee Makers Model 261,Home & Kitchen,Coffee Makers,152.28
+PRD-0281,Shoes Model 242,Fashion,Shoes,69.47
+PRD-0282,Bags Model 922,  Fashion ,Bags,281.47
+PRD-0283,Men Clothing Model 590,  Fashion ,Men Clothing,205.1
+PRD-0284,Running Shoes Model 757,Sports,Running Shoes,46.14
+PRD-0285,Smartwatches Model 948,Electronics,Smartwatches,263.51
+PRD-0286,Women Clothing Model 227,Fashion,Women Clothing,456.25
+PRD-0287,Shoes Model 454,  Fashion ,Shoes,168.1
+PRD-0288,Coffee Makers Model 228,Home & Kitchen,Coffee Makers,321.18
+PRD-0289,Coffee Makers Model 257,Home & Kitchen,Coffee Makers,92.63
+PRD-0290,Shoes Model 129,Fashion,Shoes,286.17
+PRD-0291,Smartphones Model 315,Electronics,Smartphones,387.8
+PRD-0292,Yoga Mats Model 396,Sports,Yoga Mats,254.04
+PRD-0293,Lighting Model 564,Home & Kitchen,Lighting,405.6
+PRD-0294,Smartphones Model 448,  Electronics ,Smartphones,213.65
+PRD-0295,Shoes Model 453,Fashion,Shoes,166.47
+PRD-0296,Gym Equipment Model 347,Sports,Gym Equipment,262.34
+PRD-0297,Gym Equipment Model 397,Sports,Gym Equipment,131.48
+PRD-0298,Yoga Mats Model 933,Sports,Yoga Mats,481.72
+PRD-0299,Cookware Model 578,  Home & Kitchen ,Cookware,88.08
+PRD-0300,Running Shoes Model 568,Sports,Running Shoes,54.12
+PRD-0301,Women Clothing Model 711,Fashion,Women Clothing,33.84
+PRD-0302,Running Shoes Model 370,Sports,Running Shoes,425.11
+PRD-0303,Lighting Model 299,Home & Kitchen,Lighting,206.28
+PRD-0304,Cookware Model 386,  Home & Kitchen ,Cookware,257.09
+PRD-0305,Laptops Model 447,Electronics,Laptops,203.01
+PRD-0306,Blenders Model 146,  Home & Kitchen ,Blenders,259.47
+PRD-0307,Laptops Model 252,Electronics,Laptops,403.94
+PRD-0308,Shoes Model 731,Fashion,Shoes,166.08
+PRD-0309,Cookware Model 676,Home & Kitchen,Cookware,259.76
+PRD-0310,Lighting Model 526,Home & Kitchen,Lighting,190.5
+PRD-0311,Coffee Makers Model 894,Home & Kitchen,Coffee Makers,140.11
+PRD-0312,Men Clothing Model 734,Fashion,Men Clothing,93.55
+PRD-0313,Gym Equipment Model 817,Sports,Gym Equipment,128.68
+PRD-0314,Laptops Model 807,  Electronics ,Laptops,163.71
+PRD-0315,Bags Model 968,Fashion,Bags,309.62
+PRD-0316,Laptops Model 589,Electronics,Laptops,284.83
+PRD-0317,Running Shoes Model 659,Sports,Running Shoes,235.24
+PRD-0318,Cookware Model 671,Home & Kitchen,Cookware,104.21
+PRD-0319,Blenders Model 821,Home & Kitchen,Blenders,491.31
+PRD-0320,Bags Model 914,Fashion,Bags,180.91
+PRD-0321,Cookware Model 504,  Home & Kitchen ,Cookware,341.54
+PRD-0322,Blenders Model 454,Home & Kitchen,Blenders,150.94
+PRD-0323,Yoga Mats Model 651,Sports,Yoga Mats,244.75
+PRD-0324,Cookware Model 348,  Home & Kitchen ,Cookware,311.68
+PRD-0325,Laptops Model 834,Electronics,Laptops,35.72
+PRD-0326,Gym Equipment Model 261,Sports,Gym Equipment,77.36
+PRD-0327,Yoga Mats Model 304,Sports,Yoga Mats,440.42
+PRD-0328,Cookware Model 767,Home & Kitchen,Cookware,38.99
+PRD-0329,Men Clothing Model 280,Fashion,Men Clothing,95.78
+PRD-0330,Smartwatches Model 993,Electronics,Smartwatches,101.29
+PRD-0331,Coffee Makers Model 443,  Home & Kitchen ,Coffee Makers,288.3
+PRD-0332,Lighting Model 237,Home & Kitchen,Lighting,276.22
+PRD-0333,Running Shoes Model 569,  Sports ,Running Shoes,65.2
+PRD-0334,Blenders Model 790,  Home & Kitchen ,Blenders,175.18
+PRD-0335,Women Clothing Model 537,Fashion,Women Clothing,322.98
+PRD-0336,Coffee Makers Model 588,Home & Kitchen,Coffee Makers,56.74
+PRD-0337,Blenders Model 373,  Home & Kitchen ,Blenders,197.95
+PRD-0338,Cookware Model 468,Home & Kitchen,Cookware,290.71
+PRD-0339,Men Clothing Model 802,Fashion,Men Clothing,238.04
+PRD-0340,Coffee Makers Model 326,Home & Kitchen,Coffee Makers,470.91
+PRD-0341,Women Clothing Model 482,Fashion,Women Clothing,232.94
+PRD-0342,Yoga Mats Model 780,Sports,Yoga Mats,240.71
+PRD-0343,Women Clothing Model 638,Fashion,Women Clothing,301.95
+PRD-0344,Yoga Mats Model 163,Sports,Yoga Mats,48.27
+PRD-0345,Women Clothing Model 796,  Fashion ,Women Clothing,428.7
+PRD-0346,Bags Model 564,  Fashion ,Bags,260.08
+PRD-0347,Bags Model 926,Fashion,Bags,38.29
+PRD-0348,Coffee Makers Model 692,Home & Kitchen,Coffee Makers,410.06
+PRD-0349,Smartphones Model 161,Electronics,Smartphones,353.19
+PRD-0350,Smartwatches Model 884,  Electronics ,Smartwatches,210.34
+PRD-0351,Running Shoes Model 486,Sports,Running Shoes,197.42
+PRD-0352,Gym Equipment Model 769,Sports,Gym Equipment,334.28
+PRD-0353,Coffee Makers Model 845,  Home & Kitchen ,Coffee Makers,273.26
+PRD-0354,Men Clothing Model 836,Fashion,Men Clothing,489.46
+PRD-0355,Yoga Mats Model 258,Sports,Yoga Mats,122.54
+PRD-0356,Blenders Model 928,Home & Kitchen,Blenders,365.26
+PRD-0357,Yoga Mats Model 311,Sports,Yoga Mats,
+PRD-0358,Smartphones Model 993,Electronics,Smartphones,228.76
+PRD-0359,Laptops Model 322,Electronics,Laptops,207.11
+PRD-0360,Laptops Model 849,Electronics,Laptops,151.74
+PRD-0361,Cookware Model 633,Home & Kitchen,Cookware,439.37
+PRD-0362,Bags Model 852,Fashion,Bags,39.87
+PRD-0363,Bags Model 758,Fashion,Bags,32.97
+PRD-0364,Yoga Mats Model 485,Sports,Yoga Mats,214.0
+PRD-0365,Bags Model 247,Fashion,Bags,120.42
+PRD-0366,Gym Equipment Model 237,Sports,Gym Equipment,484.22
+PRD-0367,Gym Equipment Model 560,Sports,Gym Equipment,171.83
+PRD-0368,Coffee Makers Model 486,Home & Kitchen,Coffee Makers,416.41
+PRD-0369,Smartphones Model 672,  Electronics ,Smartphones,383.23
+PRD-0370,Bags Model 115,Fashion,Bags,454.45
+PRD-0371,Women Clothing Model 590,Fashion,Women Clothing,67.48
+PRD-0372,Women Clothing Model 389,Fashion,Women Clothing,127.27
+PRD-0373,Running Shoes Model 625,Sports,Running Shoes,186.04
+PRD-0374,Running Shoes Model 959,  Sports ,Running Shoes,490.85
+PRD-0375,Blenders Model 326,Home & Kitchen,Blenders,212.83
+PRD-0376,Men Clothing Model 527,Fashion,Men Clothing,468.03
+PRD-0377,Blenders Model 351,  Home & Kitchen ,Blenders,122.71
+PRD-0378,Yoga Mats Model 941,Sports,Yoga Mats,345.57
+PRD-0379,Yoga Mats Model 914,Sports,Yoga Mats,250.39
+PRD-0380,Blenders Model 655,  Home & Kitchen ,Blenders,277.81
+PRD-0381,Smartphones Model 149,Electronics,Smartphones,46.42
+PRD-0382,Smartwatches Model 254,  Electronics ,Smartwatches,319.04
+PRD-0383,Laptops Model 782,Electronics,Laptops,192.87
+PRD-0384,Yoga Mats Model 112,Sports,Yoga Mats,13.24
+PRD-0385,Headphones Model 814,Electronics,Headphones,150.48
+PRD-0386,Gym Equipment Model 296,  Sports ,Gym Equipment,57.19
+PRD-0387,Cookware Model 515,Home & Kitchen,Cookware,204.48
+PRD-0388,Yoga Mats Model 947,Sports,Yoga Mats,351.65
+PRD-0389,Smartphones Model 157,  Electronics ,Smartphones,195.84
+PRD-0390,Laptops Model 439,  Electronics ,Laptops,424.21
+PRD-0391,Smartphones Model 680,Electronics,Smartphones,451.62
+PRD-0392,Running Shoes Model 656,  Sports ,Running Shoes,46.43
+PRD-0393,Laptops Model 701,Electronics,Laptops,164.1
+PRD-0394,Bags Model 680,Fashion,Bags,156.65
+PRD-0395,Yoga Mats Model 243,Sports,Yoga Mats,172.55
+PRD-0396,Headphones Model 448,  Electronics ,Headphones,224.17
+PRD-0397,Running Shoes Model 602,  Sports ,Running Shoes,143.93
+PRD-0398,Shoes Model 699,Fashion,Shoes,193.96
+PRD-0399,Gym Equipment Model 175,Sports,Gym Equipment,154.74
+PRD-0400,Headphones Model 857,  Electronics ,Headphones,358.72
+PRD-0401,Running Shoes Model 555,Sports,Running Shoes,54.85
+PRD-0402,Cookware Model 670,  Home & Kitchen ,Cookware,52.78
+PRD-0403,Gym Equipment Model 712,  Sports ,Gym Equipment,183.42
+PRD-0404,Lighting Model 842,  Home & Kitchen ,Lighting,212.77
+PRD-0405,Women Clothing Model 374,Fashion,Women Clothing,93.06
+PRD-0406,Gym Equipment Model 595,  Sports ,Gym Equipment,222.99
+PRD-0407,Headphones Model 708,Electronics,Headphones,130.83
+PRD-0408,Bags Model 440,  Fashion ,Bags,159.28
+PRD-0409,Running Shoes Model 766,Sports,Running Shoes,221.0
+PRD-0410,Shoes Model 421,Fashion,Shoes,474.17
+PRD-0411,Bags Model 602,Fashion,Bags,152.81
+PRD-0412,Shoes Model 216,Fashion,Shoes,410.08
+PRD-0413,Women Clothing Model 572,Fashion,Women Clothing,279.55
+PRD-0414,Bags Model 968,Fashion,Bags,417.33
+PRD-0415,Yoga Mats Model 774,Sports,Yoga Mats,320.33
+PRD-0416,Bags Model 590,Fashion,Bags,46.24
+PRD-0417,Yoga Mats Model 656,Sports,Yoga Mats,460.99
+PRD-0418,Headphones Model 187,Electronics,Headphones,408.03
+PRD-0419,Laptops Model 145,Electronics,Laptops,183.95
+PRD-0420,Running Shoes Model 364,Sports,Running Shoes,
+PRD-0421,Women Clothing Model 702,Fashion,Women Clothing,201.66
+PRD-0422,Shoes Model 187,Fashion,Shoes,246.56
+PRD-0423,Laptops Model 633,Electronics,Laptops,178.1
+PRD-0424,Running Shoes Model 426,Sports,Running Shoes,224.7
+PRD-0425,Headphones Model 451,  Electronics ,Headphones,
+PRD-0426,Laptops Model 665,Electronics,Laptops,372.84
+PRD-0427,Shoes Model 514,Fashion,Shoes,479.65
+PRD-0428,Women Clothing Model 728,Fashion,Women Clothing,
+PRD-0429,Bags Model 310,Fashion,Bags,200.53
+PRD-0430,Coffee Makers Model 474,Home & Kitchen,Coffee Makers,401.76
+PRD-0431,Blenders Model 640,Home & Kitchen,Blenders,138.55
+PRD-0432,Lighting Model 965,Home & Kitchen,Lighting,297.63
+PRD-0433,Yoga Mats Model 729,  Sports ,Yoga Mats,340.06
+PRD-0434,Laptops Model 482,Electronics,Laptops,126.9
+PRD-0435,Bags Model 290,Fashion,Bags,77.55
+PRD-0436,Yoga Mats Model 277,Sports,Yoga Mats,460.39
+PRD-0437,Bags Model 734,Fashion,Bags,101.68
+PRD-0438,Headphones Model 493,Electronics,Headphones,247.46
+PRD-0439,Running Shoes Model 600,Sports,Running Shoes,213.66
+PRD-0440,Men Clothing Model 133,Fashion,Men Clothing,399.98
+PRD-0441,Blenders Model 860,Home & Kitchen,Blenders,92.42
+PRD-0442,Yoga Mats Model 656,Sports,Yoga Mats,290.63
+PRD-0443,Coffee Makers Model 535,Home & Kitchen,Coffee Makers,226.27
+PRD-0444,Laptops Model 456,Electronics,Laptops,499.66
+PRD-0445,Smartwatches Model 314,Electronics,Smartwatches,67.52
+PRD-0446,Lighting Model 311,  Home & Kitchen ,Lighting,78.23
+PRD-0447,Headphones Model 820,Electronics,Headphones,302.46
+PRD-0448,Cookware Model 795,Home & Kitchen,Cookware,476.67
+PRD-0449,Laptops Model 383,Electronics,Laptops,394.99
+PRD-0450,Women Clothing Model 879,Fashion,Women Clothing,358.58
+PRD-0451,Running Shoes Model 484,  Sports ,Running Shoes,319.88
+PRD-0452,Gym Equipment Model 627,Sports,Gym Equipment,441.26
+PRD-0453,Cookware Model 989,Home & Kitchen,Cookware,249.14
+PRD-0454,Smartwatches Model 914,Electronics,Smartwatches,351.67
+PRD-0455,Gym Equipment Model 430,Sports,Gym Equipment,414.18
+PRD-0456,Cookware Model 907,Home & Kitchen,Cookware,73.99
+PRD-0457,Coffee Makers Model 116,  Home & Kitchen ,Coffee Makers,316.83
+PRD-0458,Laptops Model 307,Electronics,Laptops,10.33
+PRD-0459,Shoes Model 770,  Fashion ,Shoes,467.04
+PRD-0460,Cookware Model 153,  Home & Kitchen ,Cookware,335.61
+PRD-0461,Yoga Mats Model 771,Sports,Yoga Mats,352.73
+PRD-0462,Smartphones Model 331,  Electronics ,Smartphones,243.64
+PRD-0463,Gym Equipment Model 980,  Sports ,Gym Equipment,178.35
+PRD-0464,Yoga Mats Model 848,  Sports ,Yoga Mats,44.71
+PRD-0465,Smartphones Model 892,Electronics,Smartphones,441.68
+PRD-0466,Women Clothing Model 268,  Fashion ,Women Clothing,286.01
+PRD-0467,Running Shoes Model 521,Sports,Running Shoes,317.76
+PRD-0468,Gym Equipment Model 703,  Sports ,Gym Equipment,59.23
+PRD-0469,Running Shoes Model 383,Sports,Running Shoes,164.11
+PRD-0470,Laptops Model 897,Electronics,Laptops,304.0
+PRD-0471,Headphones Model 501,Electronics,Headphones,307.39
+PRD-0472,Coffee Makers Model 495,Home & Kitchen,Coffee Makers,398.95
+PRD-0473,Laptops Model 112,Electronics,Laptops,301.03
+PRD-0474,Cookware Model 474,  Home & Kitchen ,Cookware,431.8
+PRD-0475,Bags Model 169,Fashion,Bags,
+PRD-0476,Headphones Model 507,Electronics,Headphones,462.06
+PRD-0477,Lighting Model 650,Home & Kitchen,Lighting,207.12
+PRD-0478,Shoes Model 927,  Fashion ,Shoes,48.72
+PRD-0479,Shoes Model 797,Fashion,Shoes,320.8
+PRD-0480,Headphones Model 159,Electronics,Headphones,367.68
+PRD-0481,Men Clothing Model 156,Fashion,Men Clothing,66.83
+PRD-0482,Blenders Model 267,  Home & Kitchen ,Blenders,356.87
+PRD-0483,Running Shoes Model 270,Sports,Running Shoes,393.66
+PRD-0484,Blenders Model 220,Home & Kitchen,Blenders,438.0
+PRD-0485,Headphones Model 829,Electronics,Headphones,143.27
+PRD-0486,Smartwatches Model 680,Electronics,Smartwatches,186.46
+PRD-0487,Shoes Model 790,  Fashion ,Shoes,388.93
+PRD-0488,Laptops Model 112,Electronics,Laptops,11.26
+PRD-0489,Men Clothing Model 978,Fashion,Men Clothing,197.66
+PRD-0490,Smartwatches Model 427,Electronics,Smartwatches,131.65
+PRD-0491,Coffee Makers Model 153,Home & Kitchen,Coffee Makers,68.51
+PRD-0492,Women Clothing Model 170,Fashion,Women Clothing,490.89
+PRD-0493,Running Shoes Model 567,Sports,Running Shoes,162.24
+PRD-0494,Headphones Model 737,Electronics,Headphones,286.27
+PRD-0495,Bags Model 894,Fashion,Bags,486.21
+PRD-0496,Women Clothing Model 654,  Fashion ,Women Clothing,
+PRD-0497,Coffee Makers Model 969,Home & Kitchen,Coffee Makers,10.72
+PRD-0498,Coffee Makers Model 161,Home & Kitchen,Coffee Makers,491.73
+PRD-0499,Shoes Model 632,  Fashion ,Shoes,461.42
+PRD-0500,Yoga Mats Model 694,Sports,Yoga Mats,234.64
